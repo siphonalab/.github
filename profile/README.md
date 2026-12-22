@@ -11,26 +11,26 @@
 
 <p align="center">
   Intelligence doesn't have to come from one giant model in someone else's data centre.<br>
-  Siphona is an AI lab building apps that run on your own Mac, with no token costs, however much you use them.
+  Siphona is an AI lab building apps that run on your own device, with no token costs, however much you use them.
 </p>
 
 <p align="center"><a href="https://siphonalab.com">siphonalab.com</a></p>
 
 ## Products
 
-### [Portia](https://siphonalab.com/portia)
+### Portia
 
-A fully on-device AI assistant for Mac. Named after the jumping spider: a tiny brain that
+A fully on-device AI assistant. Named after the jumping spider: a tiny brain that
 still plans its route.
 
-[siphonalab.com/portia](https://siphonalab.com/portia) · [GitHub](https://github.com/siphonalab/Portia)
+Coming soon.
 
-### [mantid](https://siphonalab.com/mantid)
+### mantid
 
-Train AI models on your own Mac. Drop in spreadsheets or PDFs, pick a question, and get a
+Train AI models on your own device. Drop in spreadsheets or PDFs, pick a question, and get a
 model that predicts, forecasts or answers.
 
-[siphonalab.com/mantid](https://siphonalab.com/mantid) · [GitHub](https://github.com/siphonalab/Mantid)
+Coming soon.
 
 ## Thesis
 
